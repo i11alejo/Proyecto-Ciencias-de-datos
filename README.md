@@ -35,5 +35,5 @@ En deportes de combate como el **Wushu Sanda**, equilibrar la intensidad del ent
 
 ## Enlaces del Proyecto
 - **Dataset en Kaggle:** https://www.kaggle.com/datasets/zara2099/training-load-and-performance-dataset
-- **Archivos del Proyecto en Drive:** https://drive.google.com/drive/folders/11R4BSgMcCEO9d6A7icVNWhtmvCtSkr-7?usp=sharing
+- **Video de la implementación:** https://drive.google.com/drive/folders/11R4BSgMcCEO9d6A7icVNWhtmvCtSkr-7?usp=sharing
 - **Cuaderno en Google Colab (`src.ipynb`):** [src.ipynb](./src.ipynb)
